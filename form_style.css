@@ -1,0 +1,89 @@
+*{
+    font-family: Arial,  sans-serif;
+    font-weight: 500;
+}
+body{
+    background: #29c6f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    color: white;
+    font-weight: 700;
+}
+#form{
+    width: 600px;
+    height: 550px;
+    background-color: rgb(255, 255, 255);
+    border: 3px solid gray;
+    box-shadow: 3px 3px 4px grey;
+    border-radius: 16px;
+    /* margin: 80px 250px 400px 760px; */
+}
+#form_ass{
+    margin: 40px;
+}
+.divform{
+    margin: 6px;
+
+}
+.input{
+    margin-left: 20px;
+    font-size: 17px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 6px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 1px 1px 4px rgb(171, 169, 169);
+    border-radius: 3px;
+    width:250px;
+}
+.label{
+    font-size: 18px;
+}
+#message1{
+    position: relative;
+    bottom: 70px;
+}
+#button{
+    font-size: 16px;
+    /* box-shadow: 1px 1px 6px gray; */
+    padding: 2px;
+    width: 510px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: #43cff9;
+    color: rgb(255, 255, 255);
+    border: 2px solid black;
+    border-radius: 4px;
+}
+#button:hover{
+    cursor: pointer;
+    background-color: #1ac6fb;
+}
+#options{
+    padding-top: 10px;
+}
+#message{
+    height: 80px;
+    width:390px;
+}
+
+@media (max-width:768px){
+    #form{
+        width:400px;
+    }
+    .input{
+        width:200px;
+    }
+    #button{
+        width:310px;
+    }
+    #message{
+        width: 260px;
+    }
+}
+

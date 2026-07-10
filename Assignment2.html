@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="form_style.css">
+</head>
+<body>
+    <br> <br>
+    <h1> Contact Form Using HTML & CSS </h1>
+    <div id="form">
+        <form>
+            <div id="form_ass">
+                <div id="inner">
+                <div class="divform">
+                <label for="fullname" class="label"> Full Name </label>
+                <input type="text" id="fullname" class="input" name="full_name" placeholder="Enter your name" required>
+                </div>
+                <br>
+                <div class="divform">
+                <label for="gender" class="label" required> Gender </label>
+                <div id="options">
+                    <input type="radio" id="Male" name="gender" value="Male" required><label for="Male">Male</label>
+                    <input type="radio" id="Female" name="gender" value="Female"> <label for="Female">Female</label>
+                    <input type="radio" id="Other" name="gender" value="Other"> <label for="Other">Other </label></div>
+                </div>
+                </div>
+                <br>
+                <div class="divform">
+                <label for="email" class="label"> Email Address </label>
+                <input type="email" id="email" class="input" name="email" placeholder="name@example.com" required>
+                </div><br>
+                <div class="divform">
+                <label for="phone" class="label"> Phone Number </label>
+                <input type="tel" id="phone" class="input" name="phone" placeholder="Enter your phone number" required>
+                </div><br>
+                <div class="divform">
+                <label for="subject" class="label"> Subject </label>
+                <select id="subject" name="subject" class="input" required>
+                    <option value="" selected disabled> Select Subject </option>
+                    <option value="general"> General Inquiry </option>
+                    <option value="feedback"> Feedback </option>
+                    <option value="complaint"> Complaint </option>
+                    <option value="suggestion"> Suggestion </option>
+                    <option value="support"> Support </option>
+                    <option value="other"> Other </option>
+                </select>
+                </div>
+                <br>
+                <div class="divform">
+                <label for="message" class="label" id="message1"> Message </label>
+                <textarea id="message" name="message" placeholder="Enter your message..." class="input"></textarea>
+                <br> </div>
+                <div class="divform">
+                <button id="button"> Submit </button>
+            </div></div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+<!--full name, email address, phone no, subject, message, submit-->
